@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #334155;
+}
+
+.container {
+    display: grid;
+    height: 100vh;
+    grid-template-columns: 240px 1fr;
+    grid-template-rows: 64px 1fr auto 50px;
+}
+
+.header {
+    grid-column: 1 / 3;
+    grid-row: 1;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 24px;
+}
+
+.logo {
+    font-size: 1.2rem;
+    color: #0ea5e9;
+}
+
+.sidebar {
+    grid-column: 1;
+    grid-row: 2 / 4;
+    background-color: #1e293b;
+    color: #f1f5f9;
+    padding: 20px 10px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    padding: 12px 15px;
+    margin-bottom: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sidebar li:hover, .sidebar li.active {
+    background-color: #334155;
+}
+
+.main {
+    grid-column: 2;
+    grid-row: 2;
+    padding: 30px;
+}
+
+.main h2 {
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+.cards {
+    grid-column: 2;
+    grid-row: 3;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 0 30px 30px 30px;
+}
+
+.card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.card h3 {
+    font-size: 0.85rem;
+    color: #64748b;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #0ea5e9;
+}
+.footer {
+    grid-column: 1 / 3;
+    grid-row: 4;
+    background-color: #ffffff;
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+    color: #94a3b8;
+}
+.logout-btn {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 7px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+.logout-btn:hover {
+    background: #fee2e2;
+    color: #ef4444;
+}
+    </style>
+</head>
+
+   <div class="container">
+        <header class="header">
+            <div class="logo">Мій<b>Кабінет</b></div>
+            <button class="logout-btn">Вихід</button>
+        </header>
+
+        <aside class="sidebar">
+            <nav>
+                <ul>
+                    <li class="active">Головна</li>
+                    <li>Пацієнти</li>
+                    <li>Лікарі</li>
+                    <li>Аналітика</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main">
+            <h2>Огляд системи</h2>
+            <p>Ласкаво просимо! Тут відображається основна статистика клініки за сьогодні. Ви можете переглянути записи та стан кабінетів.</p>
+        </main>
+
+        <section class="cards">
+            <div class="card">
+                <h3>Записи</h3>
+                <p>15 пацієнтів</p>
+            </div>
+            <div class="card">
+                <h3>Лікарі</h3>
+                <p>8 на зміні</p>
+            </div>
+            <div class="card">
+                <h3>Кабінети</h3>
+                <p>4 вільні</p>
+            </div>
+            <div class="card">
+                <h3>Терміново</h3>
+                <p>2 запити</p>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>© 2026 Всі права захищено. Система працює стабільно.</p>
+        </footer>
+    </div>
+</body>
+</html>
